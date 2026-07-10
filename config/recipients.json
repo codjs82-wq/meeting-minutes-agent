@@ -1,0 +1,11 @@
+{
+  "_설명": "회의록 수신자 설정. 당분간은 본인에게만 발송한다(team=본인). 실제 팀원 추가 시 team 배열에 항목을 추가하면 된다.",
+  "_현재정책": "당분간 본인에게만 발송",
+  "test_recipient": {
+    "name": "본인(테스트)",
+    "email": "codjs82@gmail.com"
+  },
+  "team": [
+    { "name": "본인", "email": "codjs82@gmail.com", "role": "본인" }
+  ]
+}

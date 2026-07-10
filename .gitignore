@@ -1,0 +1,24 @@
+# === 비밀 정보 (절대 커밋 금지) ===
+config/.env
+.env
+
+# === 파이썬 캐시 ===
+__pycache__/
+*.py[cod]
+*.pyo
+
+# === 예시/생성 데이터 (코드·설정만 업로드) ===
+inputs/*
+outputs/*
+!inputs/.gitkeep
+!outputs/.gitkeep
+
+# 녹취록 예시 원본
+부산대 회의 녹취록 예시/
+*.zip
+
+# === OS/에디터 ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
